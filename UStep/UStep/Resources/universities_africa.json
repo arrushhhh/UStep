@@ -1,0 +1,13 @@
+
+[
+  { "name": "University of Cape Town", "city": "Cape Town, South Africa" },
+  { "name": "University of the Witwatersrand", "city": "Johannesburg, South Africa" },
+  { "name": "Stellenbosch University", "city": "Stellenbosch, South Africa" },
+  { "name": "Cairo University", "city": "Cairo, Egypt" },
+  { "name": "American University in Cairo (AUC)", "city": "Cairo, Egypt" },
+  { "name": "University of Nairobi", "city": "Nairobi, Kenya" },
+  { "name": "University of Ghana", "city": "Accra, Ghana" },
+  { "name": "University of Lagos", "city": "Lagos, Nigeria" },
+  { "name": "Makerere University", "city": "Kampala, Uganda" },
+  { "name": "University of Tunis El Manar", "city": "Tunis, Tunisia" }
+]

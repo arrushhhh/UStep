@@ -1,0 +1,13 @@
+[
+  { "name": "University of São Paulo (USP)", "city": "São Paulo, Brazil" },
+  { "name": "State University of Campinas (UNICAMP)", "city": "Campinas, Brazil" },
+  { "name": "Federal University of Rio de Janeiro (UFRJ)", "city": "Rio de Janeiro, Brazil" },
+  { "name": "University of Buenos Aires (UBA)", "city": "Buenos Aires, Argentina" },
+  { "name": "Pontifical Catholic University of Chile (PUC Chile)", "city": "Santiago, Chile" },
+  { "name": "University of Chile", "city": "Santiago, Chile" },
+  { "name": "National University of Colombia", "city": "Bogotá, Colombia" },
+  { "name": "University of the Andes (Colombia)", "city": "Bogotá, Colombia" },
+  { "name": "University of the Republic (Udelar)", "city": "Montevideo, Uruguay" },
+  { "name": "Pontifical Catholic University of Peru (PUCP)", "city": "Lima, Peru" }
+]
+

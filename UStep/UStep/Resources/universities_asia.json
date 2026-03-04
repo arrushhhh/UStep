@@ -1,0 +1,43 @@
+[
+  {
+    "name": "University of Tokyo",
+    "city": "Tokyo, Japan"
+  },
+  {
+    "name": "Kyoto University",
+    "city": "Kyoto, Japan"
+  },
+  {
+    "name": "Seoul National University",
+    "city": "Seoul, South Korea"
+  },
+  {
+    "name": "KAIST",
+    "city": "Daejeon, South Korea"
+  },
+  {
+    "name": "National University of Singapore",
+    "city": "Singapore"
+  },
+  {
+    "name": "Nanyang Technological University",
+    "city": "Singapore"
+  },
+  {
+    "name": "Tsinghua University",
+    "city": "Beijing, China"
+  },
+  {
+    "name": "Peking University",
+    "city": "Beijing, China"
+  },
+  {
+    "name": "University of Hong Kong",
+    "city": "Hong Kong"
+  },
+  {
+    "name": "Hong Kong University of Science and Technology",
+    "city": "Hong Kong"
+  }
+]
+

@@ -1,0 +1,43 @@
+
+[
+  {
+    "name": "University of Oxford",
+    "city": "Oxford, United Kingdom"
+  },
+  {
+    "name": "University of Cambridge",
+    "city": "Cambridge, United Kingdom"
+  },
+  {
+    "name": "ETH Zurich",
+    "city": "Zurich, Switzerland"
+  },
+  {
+    "name": "Imperial College London",
+    "city": "London, United Kingdom"
+  },
+  {
+    "name": "Sorbonne University",
+    "city": "Paris, France"
+  },
+  {
+    "name": "Heidelberg University",
+    "city": "Heidelberg, Germany"
+  },
+  {
+    "name": "Technical University of Munich",
+    "city": "Munich, Germany"
+  },
+  {
+    "name": "University of Amsterdam",
+    "city": "Amsterdam, Netherlands"
+  },
+  {
+    "name": "KU Leuven",
+    "city": "Leuven, Belgium"
+  },
+  {
+    "name": "University of Copenhagen",
+    "city": "Copenhagen, Denmark"
+  }
+]

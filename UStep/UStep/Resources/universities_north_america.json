@@ -1,0 +1,13 @@
+
+[
+  { "name": "Harvard University", "city": "Cambridge, MA, USA" },
+  { "name": "Massachusetts Institute of Technology (MIT)", "city": "Cambridge, MA, USA" },
+  { "name": "Stanford University", "city": "Stanford, CA, USA" },
+  { "name": "University of California, Berkeley", "city": "Berkeley, CA, USA" },
+  { "name": "California Institute of Technology (Caltech)", "city": "Pasadena, CA, USA" },
+  { "name": "Princeton University", "city": "Princeton, NJ, USA" },
+  { "name": "Yale University", "city": "New Haven, CT, USA" },
+  { "name": "University of Toronto", "city": "Toronto, Canada" },
+  { "name": "University of British Columbia (UBC)", "city": "Vancouver, Canada" },
+  { "name": "McGill University", "city": "Montreal, Canada" }
+]

@@ -1,0 +1,13 @@
+
+[
+  { "name": "University of Melbourne", "city": "Melbourne, Australia" },
+  { "name": "Australian National University (ANU)", "city": "Canberra, Australia" },
+  { "name": "University of Sydney", "city": "Sydney, Australia" },
+  { "name": "University of New South Wales (UNSW)", "city": "Sydney, Australia" },
+  { "name": "Monash University", "city": "Melbourne, Australia" },
+  { "name": "University of Queensland (UQ)", "city": "Brisbane, Australia" },
+  { "name": "University of Western Australia (UWA)", "city": "Perth, Australia" },
+  { "name": "University of Adelaide", "city": "Adelaide, Australia" },
+  { "name": "RMIT University", "city": "Melbourne, Australia" },
+  { "name": "Deakin University", "city": "Geelong, Australia" }
+]
